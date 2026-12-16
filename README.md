@@ -37,6 +37,7 @@ Based in Portugal (WET time zone). Open to remote roles and B2B work in Europe.
 
 - [**FNCode**](https://fncode.pt): co-founder of a digital solutions company building websites, process automation and AI tools.
 <!-- - FNCode's app: one line when it is public -->
+- [BC PTE Deployment](https://marketplace.visualstudio.com/items?itemName=jtavares.bc-pte-deployment): A Visual Studio Code extension for deploying Business Central apps as PTE (Per-Tenant Extensions) directly from VS Code.
 - [Notify.pt](https://notify.pt): no-code customizable pop-up solutions
 - [Exit-insights.com](https://exit-insights.com): exit pop-up tools for better conversion
 
