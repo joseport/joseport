@@ -23,7 +23,8 @@ Based in Portugal (WET time zone). Open to remote roles and B2B work in Europe.
 
 ## Open source
 
-- [**bc-pte-deployment**](https://github.com/joseport/bc-pte-deployment): VS Code extension that builds your AL app and publishes it to Business Central as a per-tenant extension (PTE), using the environments already defined in your `launch.json`.
+- [**bc-pte-deployment**](https://github.com/joseport/bc-pte-deployment): A Visual Studio Code extension for deploying Business Central apps as PTE (Per-Tenant Extensions) directly from VS Code.
+- [**DevOpsHelper**](https://github.com/joseport/DevOpsHelper): A Visual Studio Code extension that integrates Azure DevOps work items directly into your editor. Stay on top of your tasks without context switching.
 <!-- - [**bc-mcp-agent**](https://github.com/joseport/bc-mcp-agent): one line when it exists -->
 <!-- - [**bc-al-showcase**](https://github.com/joseport/bc-al-showcase): one line when it exists -->
 
