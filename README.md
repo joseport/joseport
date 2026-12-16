@@ -1,98 +1,45 @@
-<div align="center">
-  <h1>⚡ Welcome to My World!</br>I'm José Tavares </h1>
-  
-</div>
+# José Tavares
 
-<div align="center">
-  
-  ![Business Central Expert](https://img.shields.io/badge/Business%20Central-Expert-0078D7?style=for-the-badge&logo=microsoft&logoColor=white)
-  ![NAV Expert](https://img.shields.io/badge/Dynamics%20NAV-Expert-00A4EF?style=for-the-badge&logo=microsoft-dynamics-365&logoColor=white)
+**Business Central / AL developer and technical coordinator** with 7+ years in NAV and BC. I build integrations, APIs and NAV→BC migrations, and I coordinate small development teams.
 
-  ![Technical Coordinator](https://img.shields.io/badge/Technical_Coordinator-2B579A?style=for-the-badge&logo=microsoft-office&logoColor=white)
-  
-</div>
+**Co-founder of [FNCode](https://fncode.pt)**, a Portuguese digital solutions company. 
 
-## 🧙‍♂️ Business Central Wizard | Code Craftsman | Optimization Enthusiast
+Based in Portugal (WET time zone). Open to remote roles and B2B work in Europe.
 
-By day, I'm a Business Central/NAV developer and technical coordinator, transforming business challenges into elegant solutions. By night, I build developer tools and experiment with new technologies.
+<table>
+<tr>
+<td width="130"><a href="https://learn.microsoft.com/en-us/users/jostavares/credentials/72a10e73c6bb7569"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Dynamics 365 Business Central Developer Associate" width="110"></a></td>
+<td><b>Microsoft Certified: Dynamics 365 Business Central Developer Associate</b> (MB-820)<br>Earned November 2026 · <a href="https://learn.microsoft.com/en-us/users/jostavares/credentials/72a10e73c6bb7569">Verify credential</a></td>
+</tr>
+</table>
 
-```al
-codeunit 50000 "About José"
-{
-    procedure WhoAmI()
-    var
-        Developer: Record Developer;
-    begin
-        Developer.init();
-        Developer.Validate(Name , 'José Tavares');
-        Developer.Validate(Role , 'BC/NAV Developer & Technical Coordinator');
-        Developer.Validate(YearsOfExperience , 6);
-        Developer.Validate(Specialties , 'WMS, Performance Optimization, CI/CD');
-        Developer.Validate(CoffeeLevel , 'Critical');
-        Developer.Insert(true);
-        
-        Message('Hello! I turn coffee into Business Central magic!');
-    end;
-}
-```
+## What I do
 
-## 🚀 What I Do
+- **Technical coordination:** I led a 2.5-year enterprise BC project and coordinated teams of 2–4 developers, with code review.
+- **Integrations and APIs:** REST, OData and web services connecting Business Central with other systems. I built myWMS, a warehouse solution that links BC and .NET.
+- **NAV→BC migrations:** NAV 2016 and BC14 to newer versions, plus an internal migration toolkit for the Portuguese localization.
+- **Performance and delivery:** CI/CD for BC on Azure DevOps and an API refactor that ran 81% faster.
+- **Product work:** LS Central for Hotels v28 and v29 at LS Retail.
 
-- 💻 Craft custom Business Central & NAV solutions
-- 🧩 Build VS Code extensions to boost developer productivity
-- 🔍 Optimize system performance 
-- 🌐 Create micro-SaaS solutions in my spare time
+## Open source
 
-## 🛠️ Tech Toolbox
+- [**bc-pte-deployment**](https://github.com/joseport/bc-pte-deployment): VS Code extension that builds your AL app and publishes it to Business Central as a per-tenant extension (PTE), using the environments already defined in your `launch.json`.
+<!-- - [**bc-mcp-agent**](https://github.com/joseport/bc-mcp-agent): one line when it exists -->
+<!-- - [**bc-al-showcase**](https://github.com/joseport/bc-al-showcase): one line when it exists -->
 
-<div align="center">
+## Stack
 
-  ![AL](https://img.shields.io/badge/AL-00A4EF?style=flat-square&logo=microsoft&logoColor=white)
-  ![C/AL](https://img.shields.io/badge/C/AL-0078D7?style=flat-square&logo=microsoft&logoColor=white)
-  ![PowerApps](https://img.shields.io/badge/PowerApps-742774?style=flat-square&logo=powerapps&logoColor=white)
-  ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=power-automate&logoColor=white)
+**Business Central (AL):** tables · pages · reports · queries · XMLports · codeunits · API pages · events · interfaces · install and upgrade codeunits · permission sets · per-tenant extensions<br>
+**Integrations and DevOps:** REST · OData · web services · Azure DevOps · CI/CD · SQL performance tuning<br>
+**Also:** .NET · TypeScript · JavaScript · Next.js · Python · Go · Power Automate · Power Apps
 
-  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-  ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-  ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azure-devops&logoColor=white)
-  
-  ![NextJS](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+## FNCode and side projects
 
-</div>
+- [**FNCode**](https://fncode.pt): co-founder of a digital solutions company building websites, process automation and AI tools.
+<!-- - FNCode's app: one line when it is public -->
+- [Notify.pt](https://notify.pt): no-code customizable pop-up solutions
+- [Exit-insights.com](https://exit-insights.com): exit pop-up tools for better conversion
 
-## 🌟 Featured Projects
+## Contact
 
-### VS Code Extensions
-- **BC PTE Publisher**: Publish your BC apps as PTE in SAAS environments
-- **Azure DevOps Integration**: Streamline your dev workflow
-
-### Web Projects
-- **Notify.pt**: No-code customizable pop-up solutions
-- **Exit-insights.com**: Exit pop-up tools for better conversion
-
-### Others
-- **CyberChecks**: Microservices for cybersecurity (Go)
-
-<!-- ## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joseport&show_icons=true&theme=tokyonight" alt="José's GitHub stats" />
-</div> -->
-
-## 💬 Let's Talk Business (Central)!
-
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TavaresJose)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.a.pt.jp@gmail.com)
-  
-</div>
-
----
-
-<div align="center">
-  <i>⚡ If I could use AL to solve real-world problems, I'd write a codeunit to optimize coffee brewing and automate morning routines!</i>
-</div>
+[LinkedIn](https://www.linkedin.com/in/tavaresjose/)
